@@ -1,0 +1,220 @@
+group_id,term,lang
+1,書桌,zh
+1,desk,en
+1,bàn học,vi
+2,筆電,zh
+2,筆記型電腦,zh
+2,laptop,en
+2,notebook computer,en
+2,máy tính xách tay,vi
+3,腳踏車,zh
+3,自行車,zh
+3,bicycle,en
+3,bike,en
+3,xe đạp,vi
+4,電鍋,zh
+4,rice cooker,en
+4,nồi cơm điện,vi
+5,螢幕,zh
+5,顯示器,zh
+5,monitor,en
+5,màn hình,vi
+6,椅子,zh
+6,chair,en
+6,ghế,vi
+7,辦公椅,zh
+7,電腦椅,zh
+7,office chair,en
+7,ghế văn phòng,vi
+7,ghế xoay,vi
+8,沙發,zh
+8,sofa,en
+8,couch,en
+8,ghế sofa,vi
+9,床架,zh
+9,bed frame,en
+9,khung giường,vi
+10,床墊,zh
+10,mattress,en
+10,nệm,vi
+11,衣櫃,zh
+11,wardrobe,en
+11,tủ quần áo,vi
+12,書櫃,zh
+12,書架,zh
+12,bookshelf,en
+12,bookcase,en
+12,kệ sách,vi
+12,giá sách,vi
+13,鞋櫃,zh
+13,鞋架,zh
+13,shoe rack,en
+13,kệ giày,vi
+13,tủ giày,vi
+14,餐桌,zh
+14,dining table,en
+14,bàn ăn,vi
+15,檯燈,zh
+15,desk lamp,en
+15,table lamp,en
+15,đèn bàn,vi
+16,鏡子,zh
+16,mirror,en
+16,gương,vi
+17,電風扇,zh
+17,風扇,zh
+17,立扇,zh
+17,fan,en
+17,electric fan,en
+17,quạt điện,vi
+17,quạt đứng,vi
+18,冰箱,zh
+18,refrigerator,en
+18,fridge,en
+18,tủ lạnh,vi
+19,洗衣機,zh
+19,washing machine,en
+19,máy giặt,vi
+20,微波爐,zh
+20,microwave,en
+20,lò vi sóng,vi
+21,烤箱,zh
+21,oven,en
+21,lò nướng,vi
+22,快煮壺,zh
+22,熱水壺,zh
+22,kettle,en
+22,ấm đun nước,vi
+22,ấm siêu tốc,vi
+23,吹風機,zh
+23,hair dryer,en
+23,máy sấy tóc,vi
+24,吸塵器,zh
+24,vacuum cleaner,en
+24,máy hút bụi,vi
+25,除濕機,zh
+25,dehumidifier,en
+25,máy hút ẩm,vi
+26,電暖器,zh
+26,heater,en
+26,máy sưởi,vi
+27,電磁爐,zh
+27,induction cooker,en
+27,bếp từ,vi
+28,平底鍋,zh
+28,frying pan,en
+28,chảo,vi
+29,鍋子,zh
+29,湯鍋,zh
+29,pot,en
+29,nồi,vi
+30,碗盤,zh
+30,dishes,en
+30,bát đĩa,vi
+31,果汁機,zh
+31,blender,en
+31,máy xay sinh tố,vi
+32,熨斗,zh
+32,iron,en
+32,bàn ủi,vi
+32,bàn là,vi
+33,手機,zh
+33,phone,en
+33,smartphone,en
+33,điện thoại,vi
+34,平板電腦,zh
+34,平板,zh
+34,tablet,en
+34,máy tính bảng,vi
+35,耳機,zh
+35,headphones,en
+35,earphones,en
+35,tai nghe,vi
+36,鍵盤,zh
+36,keyboard,en
+36,bàn phím,vi
+37,滑鼠,zh
+37,mouse,en
+37,chuột máy tính,vi
+38,印表機,zh
+38,printer,en
+38,máy in,vi
+39,相機,zh
+39,camera,en
+39,máy ảnh,vi
+40,喇叭,zh
+40,音響,zh
+40,speaker,en
+40,loa,vi
+41,充電器,zh
+41,charger,en
+41,sạc,vi
+41,cục sạc,vi
+42,行動電源,zh
+42,power bank,en
+42,sạc dự phòng,vi
+43,電視,zh
+43,television,en
+43,tv,en
+43,tivi,vi
+44,路由器,zh
+44,router,en
+44,bộ phát wifi,vi
+45,外套,zh
+45,jacket,en
+45,coat,en
+45,áo khoác,vi
+46,毛衣,zh
+46,sweater,en
+46,áo len,vi
+47,襯衫,zh
+47,shirt,en
+47,áo sơ mi,vi
+48,牛仔褲,zh
+48,jeans,en
+48,quần jean,vi
+48,quần bò,vi
+49,洋裝,zh
+49,dress,en
+49,váy,vi
+49,đầm,vi
+50,鞋子,zh
+50,運動鞋,zh
+50,shoes,en
+50,sneakers,en
+50,giày,vi
+51,圍巾,zh
+51,scarf,en
+51,khăn quàng cổ,vi
+52,背包,zh
+52,backpack,en
+52,ba lô,vi
+53,行李箱,zh
+53,suitcase,en
+53,luggage,en
+53,vali,vi
+54,課本,zh
+54,教科書,zh
+54,textbook,en
+54,giáo trình,vi
+54,sách giáo khoa,vi
+55,字典,zh
+55,辭典,zh
+55,dictionary,en
+55,từ điển,vi
+56,小說,zh
+56,novel,en
+56,tiểu thuyết,vi
+57,漫畫,zh
+57,comic,en
+57,truyện tranh,vi
+58,吉他,zh
+58,guitar,en
+58,đàn ghi ta,vi
+59,雨傘,zh
+59,umbrella,en
+59,ô,vi
+59,cây dù,vi
+60,安全帽,zh
+60,helmet,en
+60,mũ bảo hiểm,vi

@@ -1,0 +1,7 @@
+id,prefix,name,yearly_dep,sell_minutes
+1,DT,Điện tử,0.20,45
+2,NT,Nội thất,0.10,60
+3,QA,Quần áo,0.30,20
+4,GD,Gia dụng,0.15,30
+5,SA,Sách,0.25,15
+6,KH,Khác,0.20,30

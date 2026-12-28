@@ -1,0 +1,19 @@
+{
+  "move_out_date": null,
+  "review_days": 7,
+  "rush_review_days": 3,
+  "rush_window_days": 14,
+  "price_step": 10,
+  "range_low": 0.9,
+  "range_high": 1.1,
+  "floor_ratio": 0.6,
+  "markdown_rate": 0.1,
+  "min_markdown": 10,
+  "donate_below": 100,
+  "factor_min": 0.7,
+  "factor_max": 1.2,
+  "factor_min_sales": 3,
+  "factor_max_sales": 10,
+  "exact_max_items": 20,
+  "language": "zh-Hant"
+}

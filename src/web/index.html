@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>二手物品出清</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#page" id="skip"></a>
+  <div class="boot" id="boot" hidden>
+    <strong lang="zh-Hant">正在載入二手物品出清系統</strong>
+    <progress aria-label="載入中"></progress>
+    <p lang="zh-Hant">第一次開啟需下載約 13 MB，請稍候。</p>
+    <p lang="en">First visit downloads about 13 MB. Please wait.</p>
+    <p lang="vi">Lần đầu mở cần tải khoảng 13 MB, bạn chờ một chút.</p>
+    <p class="error" id="boot-note" role="alert"></p>
+  </div>
+  <div class="app" id="app" hidden>
+    <nav class="side" id="side">
+      <div class="brand"><strong id="brand"></strong><span id="tagline"></span></div>
+      <ul id="nav"></ul>
+      <div class="foot">
+        <div class="langs" id="langs" role="group" aria-label="語言 / Language / Ngôn ngữ"></div>
+        <p class="where" id="where" hidden></p>
+        <button class="quiet" id="quit" type="button"></button>
+      </div>
+    </nav>
+    <div class="main">
+      <form class="search" id="search" role="search">
+        <label for="q" id="q-label"></label>
+        <input id="q" type="search" autocomplete="off">
+        <button class="primary" type="submit" id="q-go"></button>
+      </form>
+      <main id="page" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="drawer-host"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

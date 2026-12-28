@@ -1,0 +1,13 @@
+name,description,category,buy_price,years_used,condition,usable,expected_code,expected_price,expected_action
+Laptop Acer 14 inch,"筆電,còn sạc",DT,20000,2,tot,1,DT0001,9600,Bán
+Tai nghe hỏng,,DT,1200,2,kem,0,DT0002,270,Tái chế
+Màn hình 24 inch,monitor,DT,4000,3,tot,1,DT0003,1540,Bán
+書桌 IKEA,bàn trắng 120 cm,NT,2500,3,tot,1,NT0001,1370,Bán
+Bàn học gấp gọn,,NT,900,1,tam,1,NT0002,450,Bán
+Desk 100 cm,"wooden, small",NT,1200,2,tot,1,NT0003,730,Bán
+電鍋 大同,nồi cơm điện 6 người,GD,2400,4,tot,1,GD0001,940,Bán
+Quạt đứng,,GD,1000,2,tam,1,GD0002,400,Bán
+Áo khoác mùa đông,,QA,1500,1,nhu_moi,1,QA0001,950,Bán
+Áo thun cũ,,QA,300,3,kem,1,QA0002,40,Tặng
+Sách 計算機概論,,SA,800,1,tot,1,SA0001,450,Bán
+Xe đạp,腳踏車,KH,3500,2,tot,1,KH0001,1680,Bán
